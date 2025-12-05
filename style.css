@@ -1,0 +1,336 @@
+:root {
+    --primary-bg: #f8f9fc;
+    --text-dark: #1e293b;
+    --text-muted: #64748b;
+    --accent-red: #ef4444;
+    --card-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    
+    /* Card Colors */
+    --card-1-bg: #e0f2fe; /* Light Blue */
+    --card-1-border: #0ea5e9;
+    
+    --card-2-bg: #f0fdf4; /* Light Green */
+    --card-2-border: #22c55e;
+    
+    --card-3-bg: #fff7ed; /* Light Orange */
+    --card-3-border: #f97316;
+    
+    --card-4-bg: #fdf4ff; /* Light Purple */
+    --card-4-border: #d946ef;
+
+    --footer-bg: #1e293b;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Outfit', sans-serif;
+}
+
+body {
+    background-color: var(--primary-bg);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+/* Header */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    background: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icon {
+    font-size: 2rem;
+    color: #0f172a; /* Dark blueish */
+}
+
+.logo-icon .fa-book-open {
+    color: #e11d48; /* Reddish book cover */
+}
+
+.logo-text h1 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    line-height: 1;
+    color: #0f172a;
+}
+
+.logo-text span {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.main-nav {
+    display: flex;
+    gap: 20px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+/* Main Content */
+main {
+    padding: 2rem 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Hero Section */
+.section-title {
+    text-align: center;
+    margin-bottom: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.section-title i {
+    font-size: 1.5rem;
+    color: #e11d48;
+}
+
+.section-title h2 {
+    font-size: 1.8rem;
+    color: #0f172a;
+}
+
+/* Projects Grid */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.project-card {
+    background: white;
+    border-radius: 16px;
+    padding: 1.5rem;
+    box-shadow: var(--card-shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-top: 5px solid transparent;
+    position: relative;
+    overflow: hidden;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* Colorful Card Styles */
+.card-1 {
+    background: linear-gradient(to bottom right, #ffffff, var(--card-1-bg));
+    border-top-color: var(--card-1-border);
+}
+.card-1 .card-header i { color: var(--card-1-border); }
+
+.card-2 {
+    background: linear-gradient(to bottom right, #ffffff, var(--card-2-bg));
+    border-top-color: var(--card-2-border);
+}
+.card-2 .card-header i { color: var(--card-2-border); }
+
+.card-3 {
+    background: linear-gradient(to bottom right, #ffffff, var(--card-3-bg));
+    border-top-color: var(--card-3-border);
+}
+.card-3 .card-header i { color: var(--card-3-border); }
+
+.card-4 {
+    background: linear-gradient(to bottom right, #ffffff, var(--card-4-bg));
+    border-top-color: var(--card-4-border);
+}
+.card-4 .card-header i { color: var(--card-4-border); }
+
+
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 1rem;
+}
+
+.card-header i {
+    font-size: 1.5rem;
+}
+
+.card-header h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.card-body h4 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.2rem;
+}
+
+.subtitle {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-bottom: 1rem;
+    font-weight: 500;
+}
+
+.details-list {
+    list-style: none;
+}
+
+.details-list li {
+    font-size: 0.95rem;
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.bullet {
+    color: #10b981; /* Green bullet */
+    font-weight: bold;
+}
+
+/* Refund Note */
+.refund-note {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 2rem 0 3rem;
+    color: var(--text-dark);
+    font-weight: 500;
+}
+
+.refund-note i {
+    color: var(--accent-red);
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+/* Reviews Section */
+.reviews-section h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    color: #0f172a;
+}
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.review-card {
+    background: white;
+    padding: 1rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.speech-bubble {
+    background: #f1f5f9;
+    position: relative;
+    border-radius: 12px 12px 12px 0;
+}
+
+.reviewer-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.avatar img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #e2e8f0;
+}
+
+.reviewer-info .text {
+    display: flex;
+    flex-direction: column;
+}
+
+.review-text {
+    font-size: 0.9rem;
+    color: var(--text-dark);
+}
+
+.reviewer-info .name {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--text-muted);
+}
+
+/* Footer */
+.main-footer {
+    background: var(--footer-bg);
+    color: white;
+    padding: 2rem 5%;
+    border-radius: 20px 20px 0 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.footer-content h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.footer-content p {
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+.support-icon img {
+    width: 60px;
+    height: 60px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .main-header {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .reviews-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .main-footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+}
